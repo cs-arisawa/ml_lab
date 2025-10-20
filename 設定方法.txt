@@ -1,0 +1,11 @@
+# プッシュ時
+pip freeze > requirements.txt
+
+# プル時
+
+## 仮想環境を有効にする
+python -m venv .venv
+& .venv/Scripts/Activate.ps1
+
+## 必要なライブラリをインストール
+pip install -r requirements.txt
